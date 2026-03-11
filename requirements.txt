@@ -1,0 +1,3 @@
+numpy
+sckit-learn
+pytest
